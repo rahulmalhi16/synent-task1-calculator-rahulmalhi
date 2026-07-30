@@ -68,7 +68,12 @@ def main():
             print(f"\n{name} Result: {num1} , {num2} => {result}")
         except ZeroDivisionError as e:
             print(f"\nError: {e}")
+        except Exception as e:
+            print(f"\nUnexpected error: {e}")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:
+        print("\n\nProgram interrupted. Goodbye!")
